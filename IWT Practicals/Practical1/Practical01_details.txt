@@ -1,0 +1,27 @@
+Experiment Number & Title : Experiment 01 - Client-Server Architecture and HTTP
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To understand the client-server architecture of the web, to study common HTTP status codes, and to
+observe an HTTP request and its response using the browser's Developer Tools and a small JavaScript
+fetch() demo.
+
+Technologies / Tools Used:
+HTML5, CSS3, JavaScript (Fetch API), HTTP/1.1 Protocol, Chrome DevTools Network Inspector
+
+Source File(s) in the Folder:
+- Practical1.html
+- style.css
+- script.js
+- details.txt
+
+Brief Description & Expected Output:
+A page titled 'Practical 1: Client-Server Architecture' with the explanation of the model and the
+flow Browser -> HTTP Request -> Web Server -> HTTP Response -> Browser. A table listing 200, 301,
+404 and 500 with their meanings. A numbered list of Developer Tools steps and a 'Send GET Request'
+button.

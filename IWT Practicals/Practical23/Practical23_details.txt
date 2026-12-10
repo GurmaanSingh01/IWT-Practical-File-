@@ -1,0 +1,28 @@
+Experiment Number & Title : Experiment 23 - Website Maintenance Report and Broken Link Checker
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To study website maintenance activities - keeping a content update log, finding broken links with a
+JavaScript link checker, and validating and testing the site with standard tools.
+
+Technologies / Tools Used:
+HTML5, CSS3, JavaScript (Fetch HEAD), W3C Validators, Lighthouse
+
+Source File(s) in the Folder:
+- Practical23.html
+- style.css
+- script.js
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'Website Maintenance Report', the content update log table, the list of four links with a
+'Check Links' button and the validation checklist. On a web server / GitHub Pages, clicking Check
+Links displays: index.html: OK, Practical1.html: OK, Practical22.html: OK and missing-page.html:
+BROKEN (404). The lines may appear in a different order because each request finishes at its own
+time. If the page is opened directly from the disk (file://), every line shows 'could not check (use
+a web server)'.

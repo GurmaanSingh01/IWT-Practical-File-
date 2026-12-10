@@ -1,0 +1,24 @@
+Experiment Number & Title : Experiment 15 - Responsive News Portal (Media Queries)
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To design a responsive news portal whose layout changes from 1 column on mobiles to 2 columns on
+tablets and 3 columns on desktops using the viewport meta tag and CSS media queries.
+
+Technologies / Tools Used:
+HTML5, CSS3 Media Queries, Responsive Web Design, Viewport Meta Tag
+
+Source File(s) in the Folder:
+- Practical15.html
+- Practical15.css
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'Daily Campus News', a breaking-news banner and six news cards. Phone width: cards in 1
+column; tablet width: 2 columns; desktop width: 3 columns - the cards rearrange automatically while
+the browser window is resized.

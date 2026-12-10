@@ -1,0 +1,26 @@
+Experiment Number & Title : Experiment 05 - College Event Page (Image, Audio and Video)
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To embed multimedia in a web page - an image, an audio clip and a video - using the HTML5 img, audio
+and video elements.
+
+Technologies / Tools Used:
+HTML5 Multimedia (img, audio, video), CSS3
+
+Source File(s) in the Folder:
+- Practical5.html
+- style.css
+- script.js
+- event.svg
+- sound.wav
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'Annual Tech Fest 2026'. 'Event Poster' section showing the 600x300 poster image. 'Event
+Theme Music' section with an audio player (play, seek bar, volume).

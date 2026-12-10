@@ -1,0 +1,24 @@
+Experiment Number & Title : Experiment 13 - Product Card Layout and the Box Model
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To understand the CSS box model (content, padding, border, margin) by designing a product card and
+to compare box-sizing: content-box with border-box.
+
+Technologies / Tools Used:
+HTML5, CSS3 Box Model, box-sizing
+
+Source File(s) in the Folder:
+- Practical13.html
+- Practical13.css
+- details.txt
+
+Brief Description & Expected Output:
+A centred product card with a 'New' tag, the title 'Wireless Headphones', a description, the price
+Rs. 1,999 and a Buy Now button. Below it two boxes with identical CSS: the content-box one appears
+wider (350 px) than the border-box one (300 px), proving the difference.

@@ -1,0 +1,25 @@
+Experiment Number & Title : Experiment 09 - Student Portal (UI/UX Design)
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To design a user-friendly student portal that follows basic UI/UX principles - clear navigation,
+visible call-to-action buttons, readable information tables and a feedback form.
+
+Technologies / Tools Used:
+HTML5, CSS3, JavaScript, UI/UX Design Principles
+
+Source File(s) in the Folder:
+- Practical9.html
+- style.css
+- script.js
+- details.txt
+
+Brief Description & Expected Output:
+A page with the title 'Student Portal', welcome line, and a nav bar (Dashboard, Courses, Feedback).
+Dashboard showing Attendance 86% and Pending assignments 3 with two buttons. My Courses table with
+the two courses and the status 'Ongoing'.

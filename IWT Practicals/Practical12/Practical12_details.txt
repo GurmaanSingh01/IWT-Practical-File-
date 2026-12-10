@@ -1,0 +1,25 @@
+Experiment Number & Title : Experiment 12 - CSS Selectors, Specificity and Inheritance
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To understand the different CSS selectors, how the browser decides which rule wins (specificity and
+cascade) and how some properties are inherited by child elements.
+
+Technologies / Tools Used:
+HTML5, CSS3 Selectors, Specificity, Inheritance
+
+Source File(s) in the Folder:
+- Practical12.html
+- Practical12.css
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'Student Profile' with a profile block (name, course, highlighted roll number, skills list,
+a text box with the value 'Rahul' and a GitHub link) styled by the selector rules. A 'Specificity
+Demo' paragraph shown in purple because the ID rule beats the class and element rules. An
+'Inheritance Demo' paragraph that uses the same font as the rest of the page.

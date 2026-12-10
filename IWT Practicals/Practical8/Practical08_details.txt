@@ -1,0 +1,30 @@
+Experiment Number & Title : Experiment 08 - SEO-Friendly Web Page (Meta Tags and Favicon)
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To make a web page search-engine friendly by using a proper title, meta description, keywords,
+author and robots tags, Open Graph tags, a favicon, a logical heading structure and meaningful alt
+text.
+
+Technologies / Tools Used:
+HTML5, SEO Meta Tags, Open Graph Tags, Favicon
+
+Source File(s) in the Folder:
+- Practical8.html
+- style.css
+- script.js
+- favicon.svg
+- event.svg
+- details.txt
+
+Brief Description & Expected Output:
+Browser tab shows the title 'Web Technologies Course | Learn HTML, CSS and Bootstrap Online' with
+the favicon. Page content: header, navigation (Overview, Syllabus, Enroll), course overview, three
+syllabus units and an Enroll section with the contact e-mail and a banner image. The meta tags are
+not visible on the page; they can be checked with View Page Source or the Elements panel of the
+Developer Tools.

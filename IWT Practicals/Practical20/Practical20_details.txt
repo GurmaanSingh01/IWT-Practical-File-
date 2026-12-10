@@ -1,0 +1,26 @@
+Experiment Number & Title : Experiment 20 - Debugging and Fixing a Website (Fixed Version)
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To find and correct common HTML errors in a faulty college web page - wrong closing tags, broken
+links, missing quotes, unclosed elements and missing image/alt - and to produce the corrected
+version.
+
+Technologies / Tools Used:
+HTML5, W3C Markup Validator, Browser Developer Tools
+
+Source File(s) in the Folder:
+- Practical20_fixed.html
+- Practical20.css
+- event.svg
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'Chitkara College', a navigation bar with three working links, the 'About Us' section with
+the sentence 'We offer quality education.', a banner image and a two-item list (Engineering,
+Management), and a footer with the copyright line. No broken links or layout problems remain.

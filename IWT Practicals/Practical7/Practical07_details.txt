@@ -1,0 +1,28 @@
+Experiment Number & Title : Experiment 07 - Registration Form with HTML5 Validation
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To validate user input in a registration form using the built-in HTML5 validation attributes
+(required, pattern, minlength, maxlength, min, max) and special input types (email, tel, number,
+date).
+
+Technologies / Tools Used:
+HTML5 Form Validation (required, pattern, min/max), CSS3, JavaScript
+
+Source File(s) in the Folder:
+- Practical7.html
+- style.css
+- script.js
+- details.txt
+
+Brief Description & Expected Output:
+A form with Full Name, Email, Mobile Number, Password, Age, Date of Birth, Course and a terms check
+box. Clicking Submit with an empty or wrong field stops the submission and the browser shows a
+bubble such as 'Please fill out this field', 'Please include an '@' in the email address' or 'Enter
+exactly 10 digits' next to the first invalid field. When all fields are valid the form is accepted
+and the feedback message appears; Reset clears the form.

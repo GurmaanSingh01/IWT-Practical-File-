@@ -1,0 +1,24 @@
+Experiment Number & Title : Experiment 14 - Responsive Food Menu using Flexbox
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To create a responsive food-menu layout using CSS Flexbox so that the menu items align neatly and
+adapt to different screen sizes.
+
+Technologies / Tools Used:
+HTML5, CSS3 Flexbox, Responsive Design
+
+Source File(s) in the Folder:
+- Practical14.html
+- Practical14.css
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'Campus Cafe Menu' and five items - Veg Burger (Rs. 80), Paneer Roll (Rs. 70), Cold Coffee
+(Rs. 60), French Fries (Rs. 50) and Masala Maggi (Rs. 40). Each item shows details on one side and
+price + Order button on the other; on narrow screens the items stack/wrap to fit the width.

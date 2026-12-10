@@ -1,0 +1,27 @@
+Experiment Number & Title : Experiment 16 - CSS Pseudo-classes and Pseudo-elements
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To apply pseudo-classes (:hover, :focus, :disabled, :first-child, :last-child, :nth-child) and
+pseudo-elements (::first-letter, ::first-line, ::selection, ::before, ::after) to style elements by
+state or position.
+
+Technologies / Tools Used:
+HTML5, CSS3 Pseudo-classes and Pseudo-elements
+
+Source File(s) in the Folder:
+- Practical16.html
+- Practical16.css
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'Pseudo-classes and Pseudo-elements' and sections for link/button hover, focus and disabled
+inputs, a list with styled first/last/even items, a zebra-striped table, a paragraph with decorated
+first letter and first line, a label with a red asterisk, a quotation with quote marks and a badge.
+Interaction: colours change on hover and focus, and selecting the paragraph shows the gold selection
+colour.

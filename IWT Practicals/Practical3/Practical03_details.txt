@@ -1,0 +1,27 @@
+Experiment Number & Title : Experiment 03 - Department Webpage using Semantic HTML5
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To design a department web page using the semantic elements of HTML5 (header, nav, main, section,
+article, aside, footer) so that the structure of the page is meaningful to browsers, search engines
+and screen readers.
+
+Technologies / Tools Used:
+HTML5 Semantic Elements, CSS3
+
+Source File(s) in the Folder:
+- Practical3.html
+- style.css
+- script.js
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'Department of Computer Science & Engineering' with the tagline below it. A navigation bar
+with About, News and Faculty; clicking each scrolls to the matching section. Sections About, Latest
+News (two news articles) and Faculty, followed by the 'Quick Links' aside with Syllabus, Time Table
+and Results.

@@ -1,0 +1,25 @@
+Experiment Number & Title : Experiment 02 - Personal Profile Page (Basic HTML Tags)
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To create a personal profile web page using basic HTML: comments, headings, text-formatting tags and
+different kinds of hyperlinks (external, internal/bookmark, page-to-page and e-mail).
+
+Technologies / Tools Used:
+HTML5, CSS3, Hyperlinks, Text Formatting Tags
+
+Source File(s) in the Folder:
+- Practical2.html
+- style.css
+- script.js
+- details.txt
+
+Brief Description & Expected Output:
+Banner with the name 'GURMAAN SINGH' and 'B.E. CSE Student | Chitkara University'. 'About Me'
+paragraph with bold/italic words, followed by a line showing bold, italic, underlined, highlighted,
+deleted and inserted text, H2O and x squared. All six heading sizes from Heading 1 to Heading 6.

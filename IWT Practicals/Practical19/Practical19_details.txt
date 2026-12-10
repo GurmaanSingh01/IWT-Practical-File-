@@ -1,0 +1,25 @@
+Experiment Number & Title : Experiment 19 - Student Portal using Bootstrap Components
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To develop a responsive student portal using Bootstrap components - navbar, jumbotron-style hero
+box, cards, buttons, form controls and alerts - with simple JavaScript form validation.
+
+Technologies / Tools Used:
+HTML5, Bootstrap 5.3.3 (CDN), JavaScript Form Validation
+
+Source File(s) in the Folder:
+- Practical19.html
+- details.txt
+
+Brief Description & Expected Output:
+Blue navbar (Student Portal | Home, Courses, Contact), a white welcome box with two buttons, three
+course cards and a contact form, plus a dark footer. Submitting an empty form shows a red alert
+'Please fill in all fields correctly.'; submitting valid data shows a green alert 'Message sent
+successfully!' and clears the form. On a phone the menu collapses into a hamburger button and the
+cards stack in one column.

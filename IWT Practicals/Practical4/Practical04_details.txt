@@ -1,0 +1,25 @@
+Experiment Number & Title : Experiment 04 - Course Information Page (Lists and Tables)
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To present course information using unordered, nested and ordered lists and a properly structured
+table, together with navigation links.
+
+Technologies / Tools Used:
+HTML5 Lists and Tables, CSS3
+
+Source File(s) in the Folder:
+- Practical4.html
+- style.css
+- script.js
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'B.E. CSE - Course Information' and a navigation bar. Nested bullet list: Programming
+(Structured Programming Concepts (C), Internet & Web Technologies) and Mathematics (Linear Algebra
+and Calculus). A numbered list of four admission steps.

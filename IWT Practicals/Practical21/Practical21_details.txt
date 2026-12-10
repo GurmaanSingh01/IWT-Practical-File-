@@ -1,0 +1,28 @@
+Experiment Number & Title : Experiment 21 - Testing and Optimization of a Web Page
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To test a responsive web page on different browsers and screen sizes and to optimise its performance
+using lazy loading, image sizing, video preloading, a preloaded stylesheet and a documented test
+report.
+
+Technologies / Tools Used:
+HTML5, CSS3, Lazy Loading, Chrome DevTools, Lighthouse
+
+Source File(s) in the Folder:
+- Practical21.html
+- Practical21.css
+- event.svg
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'Responsive Event Page - Optimized' with a gallery of three event images, one video player
+(480 px wide) and the 'Browser and Screen-size Test Report' table with three rows. A checklist of
+five optimisation and testing practices at the end of the page. In DevTools -> Network the lazy
+images below the visible area are requested only after scrolling, and the video loads only its
+metadata at the start.

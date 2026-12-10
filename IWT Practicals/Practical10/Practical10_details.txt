@@ -1,0 +1,29 @@
+Experiment Number & Title : Experiment 10 - Accessible College Webpage
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To create a web page that is accessible to all users, including keyboard-only users and screen-
+reader users, by applying WCAG-style techniques such as a skip link, alt text, proper labels and
+ARIA attributes.
+
+Technologies / Tools Used:
+HTML5, CSS3, ARIA Attributes, Web Accessibility Guidelines, Keyboard Navigation Testing
+
+Source File(s) in the Folder:
+- Practical10.html
+- style.css
+- script.js
+- event.svg
+- details.txt
+
+Brief Description & Expected Output:
+Pressing Tab once shows the 'Skip to main content' link at the top; pressing Enter jumps to the main
+content. Page shows the heading 'Accessible College Webpage', navigation (Home, Gallery, Contact),
+the Campus Gallery image with a tip and a contact form (Name, Email, Preferred contact method,
+Message). Required fields are announced as required by screen readers; after sending, the result is
+read aloud via the live region.

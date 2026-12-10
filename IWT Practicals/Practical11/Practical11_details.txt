@@ -1,0 +1,26 @@
+Experiment Number & Title : Experiment 11 - Inline, Internal and External CSS
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To learn the three ways of applying CSS (inline, internal and external) and the basics of selectors,
+colours, units and typography.
+
+Technologies / Tools Used:
+HTML5, CSS3 (Inline, Internal and External), Selectors, Colors, Units, Typography
+
+Source File(s) in the Folder:
+- Practical11.html
+- Practical11.css
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'CSS Types and Basics' followed by three sections (Inline, Internal, External CSS), each
+with one styled paragraph: orange centred text, violet italic underlined text and text styled by
+Practical11.css. Colour lines in red (hex), green (RGB) and blue (HSL); three lines of different
+font-size units; a box that is half the page wide. Typography lines: bold Courier text, capitalised
+spaced text with a shadow and right-aligned struck-through text.

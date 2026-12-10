@@ -1,0 +1,25 @@
+Experiment Number & Title : Experiment 06 - Student Registration Form
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To create an online student registration form using different HTML form controls - text box,
+password box, radio buttons, check boxes, drop-down list, text area and submit/reset buttons.
+
+Technologies / Tools Used:
+HTML5 Forms, CSS3, JavaScript
+
+Source File(s) in the Folder:
+- Practical6.html
+- style.css
+- script.js
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'Online Student Registration' and a form with Full Name, Password, Gender (radio), Hobbies
+(check boxes), Course (drop-down) and Address (text area). Register and Reset buttons at the bottom.
+Reset clears every field; Register shows the feedback message produced by the script.

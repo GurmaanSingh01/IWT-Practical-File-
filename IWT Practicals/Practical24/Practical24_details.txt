@@ -1,0 +1,31 @@
+Experiment Number & Title : Experiment 24 - Final Project: Campus Connect College Website
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To design, develop and deploy a complete responsive college website, 'Campus Connect', using HTML5,
+CSS3, Bootstrap 5 and JavaScript form validation, and to publish it on GitHub Pages.
+
+Technologies / Tools Used:
+HTML5, CSS3, Bootstrap 5.3.3, JavaScript, GitHub Pages
+
+Source File(s) in the Folder:
+- Practical24.html
+- style.css
+- script.js
+- favicon.svg
+- event.svg
+- details.txt
+
+Brief Description & Expected Output:
+A single-page website: dark sticky navbar, hero banner 'Welcome to Campus Connect - Learn. Build.
+Grow.' with the Explore Courses button, About Us, Courses (three cards), Upcoming Events (three
+events with badges) and a Contact Us form, followed by a footer. Submitting the form with wrong or
+empty fields shows the 'Enter at least 3 characters.', 'Enter a valid email.' or 'Message is
+required.' messages; valid data shows the success status message. The website is deployed on GitHub
+Pages and is live at https://gurmaansingh01.github.io/IWT/ (see the GitHub Pages screenshot below:
+source 'Deploy from a branch', branch main, folder / (root)).

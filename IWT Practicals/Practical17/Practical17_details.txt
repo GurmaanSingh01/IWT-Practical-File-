@@ -1,0 +1,24 @@
+Experiment Number & Title : Experiment 17 - CSS Transforms, Transitions and Animations
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To add motion to a web page using CSS transforms (translate, scale, rotate, skew), transitions on
+hover and keyframe animations.
+
+Technologies / Tools Used:
+HTML5, CSS3 Transforms, Transitions, Keyframe Animations
+
+Source File(s) in the Folder:
+- Practical17.html
+- Practical17.css
+- details.txt
+
+Brief Description & Expected Output:
+The heading fades in. Two cards, an image box and a button react smoothly when the mouse is placed
+over them (lift, scale, rotate, skew). Three boxes below keep animating: one bounces, one spins and
+one changes colour.

@@ -1,0 +1,25 @@
+Experiment Number & Title : Experiment 22 - Deploying a Static Website on GitHub Pages
+Student Name              : Gurmaan Singh Choudhary
+Roll Number               : 2610990274
+Group                     : G13
+Semester & Program        : 1st Semester, B.E. Computer Science and Engineering (CSE)
+Course                    : Internet and Web Technologies (26CSE0106)
+University                : Chitkara University, Rajpura Campus, Punjab, India
+
+Aim / Objective:
+To learn how to publish a static website for free on the internet by creating a public GitHub
+repository, uploading the website files and enabling GitHub Pages.
+
+Technologies / Tools Used:
+HTML5, Git, GitHub, GitHub Pages
+
+Source File(s) in the Folder:
+- Practical22.html
+- style.css
+- script.js
+- details.txt
+
+Brief Description & Expected Output:
+Heading 'Deploy a Static Website on GitHub Pages' with a numbered list of six deployment steps. A
+'Pre-deployment checklist' with four bullet points and a 'This repository' section containing a link
+to the index page. After following the steps the website opens on the public GitHub Pages URL.
